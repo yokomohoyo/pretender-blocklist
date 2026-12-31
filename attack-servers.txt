@@ -1,0 +1,47 @@
+! Title: Pretender attack servers
+! https://github.com/yokomohoyo/pretender-blocklist
+! Blocks each name and all its subdomains.
+||amoreliberate.click^
+||asyncawaitapi.com^
+||ballardinteractive.com^
+||beroniw.com^
+||cdn-cookielaw.org^
+||claritydelivr.com^
+||cloudelivr.com^
+||cloudfff.com^
+||coredelivr.com^
+||designerlink.su^
+||drefdan.com^
+||euempzae.com^
+||fbifr.com^
+||franfrbar.com^
+||frclau.com^
+||friendsoftorreabbey.com^
+||g1ha.lol^
+||googie-anaiytics.com^
+||googleanalytlcs.com^
+||googlesyndication.wiki^
+||googletagrnanager.com^
+||hotelcapodistella-elba.com^
+||interseq.at^
+||jsdelivrr.net^
+||karmazarbaza.com^
+||keywordstatic.com^
+||kjhg.lol^
+||latoem.biz^
+||mioiooo.icu^
+||norediam.com^
+||ohhhhhmoney.com^
+||petradar.online^
+||qqqtan.com^
+||quickdelivr.com^
+||ramifktietpoe.com^
+||scriptcachehub.com^
+||shatamilo.com^
+||solatokra.cc^
+||startperfectsolutions.com^
+||thelifewillbefine.de^
+||triapfog.com^
+||weifile.rest^
+||wordpress-plugin.tech^
+||worktogetherr.com^
